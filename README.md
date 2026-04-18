@@ -48,6 +48,8 @@ Marketing and Product Performance Dataset/
 | Bundle | Binary | Whether product was part of bundle |
 | Subscription_Tier | Categorical | Customer tier (Basic/Standard/Premium) |
 | Subscription_Length_Months | Numeric | Duration of subscription |
+
+> **Data Source**: This dataset was obtained from Kaggle — [Marketing and Product Performance Dataset](https://www.kaggle.com/datasets/imranalishahh/marketing-and-product-performance-dataset)
 | Customer_Satisfaction | Numeric | Satisfaction score (1-10) |
 | Flash_Sale | Binary | Whether campaign was flash sale |
 | Campaign_Theme | Categorical | Marketing theme/keyword |
